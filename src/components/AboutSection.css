@@ -22,7 +22,7 @@
   /* Centered block, justified lines, last line centered. Needs lang on <html> for hyphens. */
   text-align: justify;
   text-align-last: center;
-  hyphens: auto;
+  hyphens: manual;
 }
 
 .about-tools {

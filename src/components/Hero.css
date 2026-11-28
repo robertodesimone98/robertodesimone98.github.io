@@ -6,7 +6,9 @@
 .hero-media {
   position: relative;
   overflow: hidden;
-  height: clamp(240px, 52vh, 560px);
+  /* L'altezza cresce con la larghezza (37vw ≈ rapporto 2.7:1, come ora
+     a ~1500px), con un tetto legato all'altezza della finestra. */
+  height: clamp(240px, 37vw, 75vh);
   background: var(--bg-card-image);
 }
 
@@ -17,6 +19,10 @@
   height: 100%;
   object-fit: cover;
   object-position: center;
+}
+
+.theme-brand .hero-bg {
+  object-position: center 25%;
 }
 
 .hero-content-wrap {

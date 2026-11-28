@@ -36,7 +36,7 @@ const clientsByZone = {
     { id: 'prime-video', name: 'Prime Video', logo: '/clients/prime-video.jpg', url: 'https://www.youtube.com/@PrimeVideoIT' },
     { id: 'festa-cinema-roma', name: 'Festa del Cinema di Roma', logo: '/clients/festa-cinema-roma.jpg', url: 'https://www.romacinemafest.it/it/festa-cinema-roma/' },
     { id: 'a-benetton', name: 'Alessandro Benetton', logo: '/clients/a-benetton.jpg', url: 'https://www.youtube.com/alessandrobenetton' },
-    { id: 'givova', name: 'Givova', logo: '/clients/givova.jpg', url: 'https://www.givovashopping.it/' },
+    { id: 'nimh', name: 'Not In My House', logo: '/clients/nimh.png', url: 'https://notinmyhouse.it/' },
     { id: 'nuvola-yoga', name: 'Nuvola Yoga', logo: '/clients/nuvola-yoga.jpg', url: 'https://nuvolayoga.com/' },
   ],
 }

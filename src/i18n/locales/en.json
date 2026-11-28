@@ -51,11 +51,11 @@
         },
         "miniatures": {
           "title": "Miniatures",
-          "description": "Everything is **pretty** and _tiny_!"
+          "description": "Video games captured from a unique perspective, using **techniques** and **framing** that evoke miniatures."
         },
         "camas-game-slice": {
           "title": "A Slice of indies",
-          "description": "Cama's Game Slice entrusted me with the video for their **indie games**: a series of **trailers**, a **showreel** bringing all the titles together, and the **portfolio**'s videos, from the hero to the project card previews."
+          "description": "Cama's Game Slice entrusted me with the video editing for their **indie games**: a series of **trailers**, a **showreel** bringing all the titles together, and the **portfolio**'s videos, from the hero to the project card previews."
         }
       },
       "groups": {
@@ -83,7 +83,7 @@
     "projects": {
       "items": {
         "gaming-dogs": {
-          "description": "Gaming Dogs is the gaming channel by **Slim Dogs**, combining **video games** and **storytelling** through ironic and highly polished formats."
+          "description": "Gaming Dogs is the gaming channel by **Slim Dogs**, combining **video games** and **storytelling** through ironic and professionally polished formats."
         },
         "pratt": {
           "description": "Prattquello",
@@ -121,7 +121,7 @@
           }
         },
         "prime-video": {
-          "description": "Projects created in collaboration with **Amazon Prime Video** and **Slim Dogs**, featuring writers, actors, and other figures connected to the platform's series. I handled the **editing** of videos for **YouTube** and **social** content (reels and stories) for the launch of **The Traitors Italia**."
+          "description": "Projects created in collaboration with **Amazon Prime Video** and **Slim Dogs**, featuring writers, actors, and other figures connected to the platform's series. Among these, I handled the **editing** of videos for **YouTube** and **social** content (reels and stories) for the launch of **The Traitors Italia**."
         },
         "nuvola-yoga": {
           "description": "Content for the Nuvola Yoga YouTube channel, focused on **yoga** practice and **well-being**. I handled the **editing** with a calm and **relaxed pace**, paying particular attention to the **fluidity** of the instructors' movements."
@@ -145,7 +145,7 @@
           "description": "Editing of the **Not In My House 24** event held on June 7, 2024, created for **Roma3x3** and sponsored by **Givova**. I edited the video to highlight the **energy** of the **basketball** tournament, using only footage shot by me. The video features dynamic sequences capturing the most spectacular and **intense** moments of the day. I wanted to give the event a personal touch through this **independent** edit, highlighting not only the action on the court, but also the **sportsmanship** and **passion** of the players."
         },
         "aspettando-il-779": {
-          "description": "**Aspettando il 779** (_Waiting for bus 779_) is a collaboration with fellow **Videomaking** students and teachers at **Accademia Informatica** to create a short film inspired by the play **_Waiting for Godot_**. In the short film, I worked as a camera **operator** and, in part, as an **editor**. The story revolves around waiting for an ATAC bus in Rome, a common experience that becomes the heart of the story, blending **humor and reflection** in a realistic setting."
+          "description": "**Aspettando il 779** (_Waiting for bus 779_) is a collaboration with fellow **Videomaking** students and teachers at **Accademia Informatica** to create a short film inspired by the play **_Waiting for Godot_**. In the short film, I worked as a camera **operator** and, in part, as an **editor**. The story revolves around waiting for a bus in Rome, a common experience that becomes the heart of the story, blending **humor and reflection** in a realistic setting."
         },
         "ops": {
           "description": "Short film written and directed by me, developed in **three hours** and shot in a **single take**, exploring a **paradoxical** situation involving a car accident. Through a screenplay and direction built around **dark and bizarre humor**, the short plays with the audience's expectations, offering a **surreal** and unique take on an **unexpected situation**."
@@ -170,8 +170,8 @@
   "about": {
     "title": "About",
     "role": "Video Editor",
-    "introGaming": "I'm a <hl>video editor</hl> and gaming is my thing: I cut highlights, trailers and Instagram content with one goal, keeping viewers watching from the first second. I work on <hl>rhythm</hl>, sound and the moments that make the difference, because a good clip doesn't just show the game: it tells it.",
-    "introBrand": "I'm a <hl>video editor</hl> working with brands and creators to turn ideas and raw footage into clear, polished videos. I focus on <hl>social</hl> content and brand videos, with attention to visual consistency, pacing and message. My goal is for every video to sound like the brand behind it.",
+    "introGaming": "I'm a <hl>video editor</hl> and gaming is my <hl>passion</hl>. I cut highlights, trailers and Instagram content with one goal: keeping viewers watching from the first second. I work on <hl>rhythm</hl>, sound and the moments that make the difference, because a good clip doesn't just show the game: it <hl>tells</hl> it.",
+    "introBrand": "I'm a <hl>video editor</hl> working with brands and creators to turn ideas and raw footage into <hl>clear, polished videos</hl>. I focus on <hl>social</hl> content and brand videos, with attention to visual consistency, pacing and message. My goal is for every video to sound like the brand <hl>behind</hl> it.",
     "toolsLabel": "Tools"
   },
   "projects": {

@@ -102,9 +102,9 @@ export const brandProjects = [
     cover: '/covers/brand/slim-dogs-cover.jpg',
     hero: image('/heroes/nome-progetto.jpg'),     // oppure yt('ID_VIDEO')
     preview: '', // facoltativo
-    link: { type: 'website', url: 'https://www.youtube.com/@Slimdogs' },// facoltativo, bottone in fondo
+    link: { type: 'youtube', url: 'https://www.youtube.com/@Slimdogs' },// facoltativo, bottone in fondo
     sections: [
-      section('video', row([
+      section('youtube', row([
         yt('vh-y5n-3uJ8'),
         yt('1QhH5Zr5H74'),
       ])),
@@ -246,11 +246,11 @@ export const brandProjects = [
   },
   {
     slug: 'nimh24',            // URL + chiave dei testi nei locales
-    title: 'NIMH24 (Givova)',           // mostrato così com'è, non tradotto
+    title: 'NIMH24 - Givova',           // mostrato così com'è, non tradotto
     category: 'social',               // 'social' | 'motion' | 'color' | 'short-film' | ...
     origin: 'client',                 // 'client' | 'channel' | 'personal' | 'course'
-    client: 'Givova',
-    clientUrl: 'https://www.givovashopping.it/',         // facoltativo, il nome diventa un link
+    client: 'Not in My House',
+    clientUrl: 'https://notinmyhouse.it/',         // facoltativo, il nome diventa un link
     channels: [],
     period: { from: '2024-06' },   // 'to' può essere 'present' o mancare
     cover: '/covers/brand/nimh24-cover.jpg',
