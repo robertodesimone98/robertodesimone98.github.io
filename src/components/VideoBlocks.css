@@ -36,6 +36,17 @@
   gap: var(--vgap);
 }
 
+  /* Pages with looping clips: a bit more air between them */
+.vrows:has(video) {
+  --vgap: 56px;
+}
+
+@media (max-width: 640px) {
+  .vrows:has(video) {
+    --vgap: 36px;
+  }
+}
+
 /* Sections side by side: one column each, titles/descriptions centered over the video.
    Stacked (one per line) on phones, see the media query below. */
 .vcolumns {

@@ -1,4 +1,4 @@
-import { image, yt, ig, drive, row, section } from '../shared/blocks'
+import { image, yt, ig, drive, row, section, grid, loopSet } from '../shared/blocks'
 
 export const brandProjects = [
   {
@@ -204,8 +204,8 @@ export const brandProjects = [
     preview: '', // facoltativo
     link: null, // facoltativo, bottone in fondo
     sections: [
-      section('video', row([yt('ID_YOUTUBE'), yt('ALTRO_ID')])),
-      section('reels', row([ig('https://www.instagram.com/reel/...', '/ig-previews/x.jpg')], 'lg')),
+      // clips in order, 2 per row (use 1 for one per line)
+      section('clips', ...grid(loopSet('cg', 6), 1)),
     ],
   },
   {
@@ -222,8 +222,8 @@ export const brandProjects = [
     preview: '', // facoltativo
     link: null,// facoltativo, bottone in fondo
     sections: [
-      section('video', row([yt('ID_YOUTUBE'), yt('ALTRO_ID')])),
-      section('reels', row([ig('https://www.instagram.com/reel/...', '/ig-previews/x.jpg')], 'lg')),
+      // clips in order, 2 per row (use 1 for one per line)
+      section('clips', ...grid(loopSet('ae1', 8), 1)),
     ],
   },
   {
@@ -240,8 +240,8 @@ export const brandProjects = [
     preview: '', // facoltativo
     link: null,// facoltativo, bottone in fondo
     sections: [
-      section('video', row([yt('ID_YOUTUBE'), yt('ALTRO_ID')])),
-      section('reels', row([ig('https://www.instagram.com/reel/...', '/ig-previews/x.jpg')], 'lg')),
+      // clips in order, 2 per row (use 1 for one per line)
+      section('clips', ...grid(loopSet('ae2', 7), 1)),
     ],
   },
   {

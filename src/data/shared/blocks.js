@@ -6,6 +6,7 @@
 //   { kind: 'drive',     id: 'fileId',  orientation: 'h' | 'v', cover }  -> click plays in place
 //   { kind: 'instagram', url: 'https://...', orientation: 'v',  cover }  -> click opens the link
 //   { kind: 'image',     src }                                           -> hero only, not clickable
+//   { kind: 'loop',      src, poster, orientation: 'h' | 'v' }            -> muted looping mp4, not clickable
 //
 // ROW:   { items: [tile | stack, ...], size?: 'sm' | 'md' | 'lg' }
 //        All items of a row share the same height, whatever the mix.
@@ -25,6 +26,19 @@ export const yt = (id, cover = ytThumb(id), orientation = 'h') => ({ kind: 'yout
 export const drive = (id, cover, orientation = 'h') => ({ kind: 'drive', id, orientation, cover })
 export const ig = (url, cover, orientation = 'v') => ({ kind: 'instagram', url, orientation, cover })
 export const image = (src) => ({ kind: 'image', src })
+
+// Looping clip (replaces the old GIFs). The poster is the .jpg with the same name next to the mp4.
+//   loop('/videos/loops/cg-1.mp4')
+export const loop = (src, orientation = 'h') => ({
+  kind: 'loop',
+  orientation,
+  src,
+  poster: src.replace(/\.mp4$/, '.jpg'),
+})
+
+// Numbered clips of one set, in order: loopSet('cg', 3) -> cg-1, cg-2, cg-3 (all in public/videos/loops/)
+export const loopSet = (prefix, count) =>
+  Array.from({ length: count }, (_, i) => loop(`/videos/loops/${prefix}-${i + 1}.mp4`))
 
 export const stack = (...tiles) => ({ stack: tiles })
 export const row = (items, size) => ({ items, size })

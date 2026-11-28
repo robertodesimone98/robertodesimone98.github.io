@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { SiYoutube, SiInstagram, SiGoogledrive } from 'react-icons/si'
 import { LuArrowUpRight } from 'react-icons/lu'
+import LoopVideo from './LoopVideo'
 import './VideoTile.css'
 
 const PLATFORMS = {
@@ -34,6 +35,7 @@ function nextYoutubeThumb(img) {
 //   youtube / drive -> click swaps the cover for the player, in place
 //   instagram       -> click opens the post in a new tab (it cannot be played here)
 //   image           -> hero only: plain picture, not clickable
+//   loop            -> muted looping clip (mp4), plays while on screen, not clickable
 // The size comes from the parent through `style` / `className`.
 function VideoTile({ tile, title, className = '', style }) {
   const { t } = useTranslation()
@@ -46,6 +48,14 @@ function VideoTile({ tile, title, className = '', style }) {
     return (
       <div className={`${rootClass} vtile--static`} style={style}>
         <img className="vtile-cover" src={tile.src} alt={title} />
+      </div>
+    )
+  }
+
+  if (tile.kind === 'loop') {
+    return (
+      <div className={`${rootClass} vtile--static`} style={style}>
+        <LoopVideo className="vtile-cover" src={tile.src} poster={tile.poster} label={title} />
       </div>
     )
   }
