@@ -1,10 +1,15 @@
-# Portfolio Roberto De Simone
+# Roberto De Simone - Video Editor Portfolio
 
-[https://robertodesimone98.github.io/](https://robertodesimone98.github.io/)
+Portfolio of Roberto De Simone, video editor.
 
-robertodesimone1998@gmail.com
+🔗 **https://robertodesimone98.github.io**
 
-[Instagram](https://www.instagram.com/roberto.koi_)
+The site has two sections:
 
-[LinkedIn](https://www.linkedin.com/in/roberto-desimone/)
+- **Gaming**: video projects about video games
+- **Brand**: social and brand video projects
 
+Available in Italian and English.
+
+## License
+This repository contains the source code for a personal portfolio and is not licensed for reuse. Feel free to look around, but please don't copy the content or design as your own.

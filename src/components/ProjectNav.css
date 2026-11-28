@@ -1,0 +1,175 @@
+.project-nav-fixed {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--bg-page);
+  border-top: 1px solid var(--border-default);
+  z-index: 5;
+}
+
+.project-nav-fixed-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 12px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Clickable => primary accent on hover (title underline grows from the left). */
+.nav-link {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  max-width: 45%;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.nav-link:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.nav-link.next {
+  margin-left: auto;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.nav-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+}
+
+/* List of the linked project: muted when it is the same list, secondary accent
+   (non-clickable emphasis) when it changes. */
+.nav-group {
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+}
+
+.nav-group.is-other {
+  color: var(--accent-secondary);
+}
+
+/* Arrow next to the label: clickable => primary accent (orange on brand, green on
+   gaming). On hover/focus it moves 3px in its own direction. */
+.nav-arrow {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  color: var(--accent-primary);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .nav-arrow {
+    transition: transform 0.25s ease;
+  }
+
+  .nav-link.prev:hover .nav-arrow,
+  .nav-link.prev:focus-visible .nav-arrow {
+    transform: translateX(-3px);
+  }
+
+  .nav-link.next:hover .nav-arrow,
+  .nav-link.next:focus-visible .nav-arrow {
+    transform: translateX(3px);
+  }
+}
+
+.nav-title {
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  width: fit-content;
+  display: inline-block;
+  position: relative;
+  padding-bottom: 3px;
+  transition: color 0.2s ease;
+}
+
+.nav-title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background: var(--accent-primary);
+  transition: width 0.25s ease;
+}
+
+.nav-link:hover .nav-title,
+.nav-link:focus-visible .nav-title {
+  color: var(--accent-primary);
+}
+
+.nav-link:hover .nav-title::after {
+  width: 100%;
+}
+
+/* Brand: HUD corners around the whole link (label + title), defined in theme.css.
+   Not on the title itself: it has overflow: hidden (ellipsis) and would clip them.
+   The orange title colour is in theme.css too. */
+.theme-brand .nav-title::after {
+  display: none;
+}
+
+/* Gaming: glowing dot under the title (as the navbar) instead of the line,
+   and green at rest -> white on hover (same as the .link-accent links). */
+.theme-gaming .nav-title {
+  padding-bottom: 12px;
+  color: var(--accent-primary);
+}
+
+.theme-gaming .nav-link:focus-visible .nav-title {
+  color: var(--text-primary);
+}
+
+@media (hover: hover) {
+  .theme-gaming .nav-link:hover .nav-title {
+    color: var(--text-primary);
+  }
+}
+
+.theme-gaming .nav-title::after {
+  left: 50%;
+  bottom: 2px;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  border-radius: 50%;
+  box-shadow: var(--nav-glow);
+  transform: scale(0);
+  transition: transform 0.25s ease;
+}
+
+.theme-gaming .nav-link:hover .nav-title::after,
+.theme-gaming .nav-link:focus-visible .nav-title::after {
+  width: 6px;
+  transform: scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-gaming .nav-title::after {
+    transition: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .project-nav-fixed-inner {
+    padding: 10px 20px;
+  }
+}

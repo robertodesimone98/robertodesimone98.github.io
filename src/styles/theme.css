@@ -1,0 +1,535 @@
+/* ==========================================================================
+   THEME — two zones (gaming / brand), same components.
+   Values marked [CONFIRMED] come from the validated mockups / decision files.
+   Values marked [DERIVED] are NEW, chosen to fit the mockups: review them.
+   ========================================================================== */
+
+/* Fallback so the page is never unstyled outside a zone wrapper
+   (e.g. the Landing before it applies its own styles). Same as gaming. */
+:root {
+  --bg-page: #0d1210;
+  --bg-card: #111a16;
+  --bg-card-image: #17231e;
+  --bg-section-alt: #0f1613;
+  --border-default: #1f2c26;
+  --border-strong: #2a3a33;
+
+  --text-primary: #EEF0EE;
+  --text-secondary: #B4BDB8;
+  --text-muted: #8A958F;
+
+  --accent-primary: #23b08b;
+  --accent-primary-on: #062018;
+  --accent-secondary: #F2711C;
+
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'Manrope', -apple-system, sans-serif;
+
+  --skill-badge-bg: #E8E6E0;
+  --skill-badge-icon: #0d1210;
+
+  --btn-contact-background: rgba(35, 176, 139, 0.12);
+  --btn-shadow: rgba(35, 176, 139, 0.5);
+  --nav-glow: 0 0 10px 1px rgba(35, 176, 139, 0.8);
+
+  --selection-text: rgba(35, 176, 139, 0.35);
+}
+
+/* Zone wrapper: also carries background/color/font, because body only sees
+   :root variables, not the ones overridden by the wrapper. */
+.theme-gaming,
+.theme-brand {
+  min-height: 100vh;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.theme-gaming {
+  --bg-page: #0d1210;                 /* [CONFIRMED] */
+  --bg-card: #111a16;                 /* [DERIVED] */
+  --bg-card-image: #17231e;           /* [DERIVED] */
+  --bg-section-alt: #0f1613;          /* [DERIVED] */
+  --border-default: #1f2c26;          /* [DERIVED] */
+  --border-strong: #2a3a33;           /* [DERIVED] */
+
+  --text-primary: #EEF0EE;            /* [DERIVED] */
+  --text-secondary: #B4BDB8;          /* [DERIVED] */
+  --text-muted: #8A958F;              /* [DERIVED] */
+
+  --accent-primary: #23b08b;          /* [CONFIRMED] clickable */
+  --accent-primary-on: #062018;       /* [DERIVED] dark text on teal, as in mockup */
+  --accent-secondary: #F2711C;        /* [CONFIRMED] non-clickable emphasis */
+
+  --font-display: 'Bebas Neue', sans-serif;   /* [CONFIRMED] */
+  --font-body: 'Manrope', -apple-system, sans-serif;
+
+  --skill-badge-bg: #E8E6E0;          /* [DERIVED] kept from reference */
+  --skill-badge-icon: #0d1210;        /* [DERIVED] */
+
+  --btn-contact-background: rgba(35, 176, 139, 0.12);   /* [DERIVED] same pattern as reference */
+  --btn-shadow: rgba(35, 176, 139, 0.5);                /* [DERIVED] hard offset shadow of gaming buttons, same green */
+  --nav-glow: 0 0 10px 1px rgba(35, 176, 139, 0.8);     /* [DERIVED] glow around the nav dot, gaming only */
+
+  --selection-text: #F2711C;
+  --selection-shadow: 1px 1px 0 rgba(242, 113, 28, 0.55);
+}
+
+.theme-brand {
+  --bg-page: #FAF7F2;                 /* [CONFIRMED] */
+  --bg-card: #FFFFFF;                 /* [DERIVED] */
+  --bg-card-image: #EFEAE1;           /* [DERIVED] */
+  --bg-section-alt: #F3EEE6;          /* [DERIVED] */
+  --border-default: #E6DFD3;          /* [DERIVED] */
+  --border-strong: #D6CDBE;           /* [DERIVED] */
+
+  --text-primary: #2A2723;            /* [DERIVED] */
+  --text-secondary: #5F5A52;          /* [DERIVED] */
+  --text-muted: #8A847B;              /* [DERIVED] */
+
+  --accent-primary: #F2711C;          /* [CONFIRMED] clickable */
+  --accent-primary-on: #FFFFFF;       /* [DERIVED] white text on orange, as in mockup */
+  --accent-secondary: #23b08b;        /* [CONFIRMED] non-clickable emphasis */
+
+  --font-display: 'Fraunces', Georgia, serif;   /* [CONFIRMED] weight 500 */
+  --font-body: 'Manrope', -apple-system, sans-serif;
+
+  --skill-badge-bg: #2A2723;          /* [DERIVED] */
+  --skill-badge-icon: #FAF7F2;        /* [DERIVED] */
+
+  --btn-contact-background: rgba(242, 113, 28, 0.12);   /* [DERIVED] */
+  --nav-glow: none;                                     /* [DERIVED] no glow on brand */
+
+  --selection-text: #23b08b;
+  --selection-shadow: 0 0 8px rgba(35, 176, 139, 0.9);
+}
+
+/* Shared rules, copied from the reference (engine badges removed:
+   game-programmer specific). The glow is the only addition. */
+/* Button: one shared class, a different look per zone.
+   Markup: <button class="btn btn--primary"> or <Link class="btn btn--secondary">.
+   Gaming = flat hard offset shadow that "presses" on hover.
+   Brand  = HUD corners that open around the button on hover/focus; primary: the orange
+            fill stays and the label (or icon) turns dark, secondary: the outline button
+            fills orange with a dark label. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 0 24px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background-color: transparent;   /* kills the native button grey */
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;                /* Manrope 500 is already loaded */
+  letter-spacing: 0.02em;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn--sm {
+  min-height: 36px;
+  padding: 0 18px;
+  font-size: 13px;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 3px;
+}
+
+/* ---- Gaming: offset shadow, same green ---- */
+.theme-gaming .btn {
+  border-width: 1.5px;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  box-shadow: 4px 4px 0 var(--btn-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.theme-gaming .btn--sm {
+  font-size: 15px;
+}
+
+.theme-gaming .btn--primary {
+  background: var(--accent-primary);
+  color: var(--accent-primary-on);
+  border-color: var(--accent-primary);
+}
+
+.theme-gaming .btn--secondary {
+  background: transparent;
+  color: var(--accent-primary);
+  border-color: var(--accent-primary);
+}
+
+.theme-gaming .btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--btn-shadow);
+}
+
+.theme-gaming .btn--primary:hover {
+  color: #FFFFFF;                  /* [DERIVED] white label on hover */
+}
+
+/* Secondary: the label turns white, like the primary. No background change (the old
+   12% tint was barely visible on the dark page and looked muddy over images). */
+.theme-gaming .btn--secondary:hover {
+  color: #FFFFFF;                  /* [DERIVED] white label on hover */
+}
+
+/* Must come after :hover to win on equal specificity. */
+.theme-gaming .btn:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0 0 0 transparent;
+}
+
+/* ---- Brand: HUD corners (buttons and text links) ----
+   Hover/focus: L-shaped corners open outward from the element's edge.
+   - Buttons: four corners (10px arms, 2px thick), opening to -6px.
+   - Text links: two opposite corners, top-right and bottom-left (7px arms, 1.5px thick),
+     opening to -3px. Lighter, so they don't turn a line of text into a crosshair.
+   The corners never change the element's own colours; what changes inside the button is
+   defined with the buttons below (primary: the label turns dark; secondary: the
+   background fills orange). Text links keep their colour and just get the corners.
+   Used by: .btn, .link-accent, project prev/next (.nav-link). The header nav links do
+   not use ::before: they get ONE sliding pair of the same corners (.nav-lock, Header.css).
+   Nothing clips the 6px around buttons or the 3px around links (checked: Hero,
+   ProjectsSection, ProjectDetail, headers, ProjectNav); if one ever does, add padding
+   there or reduce the offset. */
+.theme-brand .btn,
+.theme-brand .nav-link {
+  position: relative;          /* anchor for the corners (.link-accent and .nav a already are) */
+}
+
+/* Shared by buttons and links: box, visibility, transition. */
+.theme-brand .btn::before,
+.theme-brand .link-accent::before,
+.theme-brand .nav-link::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  --c: var(--accent-primary);  /* local to the pseudo-element */
+  transition: inset 0.2s ease, opacity 0.2s ease;
+}
+
+/* Buttons: four corners. */
+.theme-brand .btn::before {
+  background:
+    linear-gradient(var(--c), var(--c)) 0 0 / 10px 2px no-repeat,
+    linear-gradient(var(--c), var(--c)) 0 0 / 2px 10px no-repeat,
+    linear-gradient(var(--c), var(--c)) 100% 0 / 10px 2px no-repeat,
+    linear-gradient(var(--c), var(--c)) 100% 0 / 2px 10px no-repeat,
+    linear-gradient(var(--c), var(--c)) 0 100% / 10px 2px no-repeat,
+    linear-gradient(var(--c), var(--c)) 0 100% / 2px 10px no-repeat,
+    linear-gradient(var(--c), var(--c)) 100% 100% / 10px 2px no-repeat,
+    linear-gradient(var(--c), var(--c)) 100% 100% / 2px 10px no-repeat;
+}
+
+/* Text links: two opposite corners, top-right and bottom-left. */
+.theme-brand .link-accent::before,
+.theme-brand .nav-link::before {
+  background:
+    linear-gradient(var(--c), var(--c)) 100% 0 / 7px 1.5px no-repeat,
+    linear-gradient(var(--c), var(--c)) 100% 0 / 1.5px 7px no-repeat,
+    linear-gradient(var(--c), var(--c)) 0 100% / 7px 1.5px no-repeat,
+    linear-gradient(var(--c), var(--c)) 0 100% / 1.5px 7px no-repeat;
+}
+
+@media (hover: hover) {
+  .theme-brand .btn:hover::before {
+    inset: -6px;
+    opacity: 1;
+  }
+
+  .theme-brand .link-accent:hover::before,
+  .theme-brand .nav-link:hover::before {
+    inset: -3px;
+    opacity: 1;
+  }
+}
+
+/* Keyboard focus: same corners. They replace the outline here; the outline is kept
+   transparent so it still shows in forced-colors (high contrast) mode. */
+.theme-brand .btn:focus-visible,
+.theme-brand .link-accent:focus-visible,
+.theme-brand .nav a:focus-visible,
+.theme-brand .nav-link:focus-visible {
+  outline: 2px solid transparent;
+}
+
+.theme-brand .btn:focus-visible::before {
+  inset: -6px;
+  opacity: 1;
+}
+
+.theme-brand .link-accent:focus-visible::before,
+.theme-brand .nav-link:focus-visible::before {
+  inset: -3px;
+  opacity: 1;
+}
+
+/* Buttons */
+.theme-brand .btn {
+  /* One single transition for the element: a second rule would override this one. */
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Primary: orange fill, white label. */
+.theme-brand .btn--primary {
+  background-color: var(--accent-primary);
+  color: var(--accent-primary-on);
+  border-color: var(--accent-primary);
+}
+
+/* Secondary: outline, orange label. */
+.theme-brand .btn--secondary {
+  background-color: transparent;
+  color: var(--accent-primary);
+  border-color: var(--accent-primary);
+}
+
+/* Secondary hover/focus: the outline button fills orange and the label turns dark
+   (--text-primary). No new colour values. */
+@media (hover: hover) {
+  .theme-brand .btn--secondary:hover {
+    background-color: var(--accent-primary);
+    border-color: var(--accent-primary);
+    color: var(--text-primary);
+  }
+}
+
+.theme-brand .btn--secondary:focus-visible {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+}
+
+/* Primary hover/focus: the orange fill never changes; only the content (label or icon)
+   turns dark (--text-primary). The label is plain text inside the button: no markup
+   needed. */
+@media (hover: hover) {
+  .theme-brand .btn--primary:hover {
+    color: var(--text-primary);
+  }
+}
+
+.theme-brand .btn--primary:focus-visible {
+  color: var(--text-primary);
+}
+
+/* After the hover rules so it wins on equal specificity. */
+.theme-brand .btn:active {
+  transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-gaming .btn,
+  .theme-brand .btn,
+  .theme-brand .btn::before,
+  .theme-brand .link-accent::before,
+  .theme-brand .nav-link::before {
+    transition: none;
+  }
+  .theme-gaming .btn:hover,
+  .theme-gaming .btn:active,
+  .theme-brand .btn:active {
+    transform: none;
+  }
+}
+
+.link-accent {
+  color: var(--accent-primary);
+  text-decoration: none;
+  position: relative;
+}
+
+.link-accent::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 1px;
+  background: var(--accent-primary);
+  transition: width 0.25s ease;
+}
+
+.link-accent:hover::after {
+  width: 100%;
+}
+
+/* Gaming: same indicator as the navbar (.nav-dot in Header.css): a glowing dot
+   under the link instead of the underline. Brand keeps the underline. */
+.theme-gaming .link-accent::after {
+  left: 50%;
+  bottom: -9px;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  border-radius: 50%;
+  box-shadow: var(--nav-glow);
+  transform: scale(0);
+  transition: transform 0.25s ease;
+}
+
+.theme-gaming .link-accent:hover::after,
+.theme-gaming .link-accent:focus-visible::after {
+  width: 6px;
+  transform: scale(1);
+}
+
+/* Gaming: green at rest, white on hover (like the navbar links); the dot stays green. */
+.theme-gaming .link-accent {
+  transition: color 0.2s ease;
+}
+
+.theme-gaming .link-accent:focus-visible {
+  color: var(--text-primary);
+}
+
+@media (hover: hover) {
+  .theme-gaming .link-accent:hover {
+    color: var(--text-primary);
+  }
+}
+
+/* ---- Brand text links ----
+   Orange at rest, same colour on hover/focus: the feedback is the two-corner HUD
+   defined above (a lighter version of the button corners). Applies to: inline links
+   (.link-accent), header nav links (.nav a) and project prev/next (.nav-link, orange
+   title). The mobile menu rows are full width, so corners would not fit: they stay
+   plain orange text.
+   Hover/focus: the text turns dark (--text-primary) while the corners stay orange, the
+   same accent -> text colour change as the logo and the gaming links. The hover rules
+   below are more specific than Header.css / ProjectNav.css, so they win over their
+   own hover colours.
+   Active nav link (and active mobile menu row): dark text too, always. In the header
+   the sliding corners (.nav-lock) mark it; the other links stay orange.
+   Gaming keeps its dot instead. */
+.theme-brand .link-accent,
+.theme-brand .nav a,
+.theme-brand .nav-title,
+.theme-brand .mobile-menu > a {
+  color: var(--accent-primary);
+}
+
+/* .nav a and .nav-title already have a colour transition (Header.css, ProjectNav.css). */
+.theme-brand .link-accent {
+  transition: color 0.2s ease;
+}
+
+@media (hover: hover) {
+  .theme-brand .link-accent:hover,
+  .theme-brand .nav a:hover,
+  .theme-brand .nav-link:hover .nav-title {
+    color: var(--text-primary);
+  }
+}
+
+.theme-brand .link-accent:focus-visible,
+.theme-brand .nav a:focus-visible,
+.theme-brand .nav-link:focus-visible .nav-title {
+  color: var(--text-primary);
+}
+
+.theme-brand .nav a.active,
+.theme-brand .mobile-menu > a.active {
+  color: var(--text-primary);
+}
+
+/* The active nav page is told apart by the sliding corners (.nav-lock) and its dark text.
+   Small box around the text: it sets the size of the corners (3px outside this box,
+   ~5px from the text). The negative margin keeps the text exactly where it was. */
+.theme-brand .link-accent {
+  padding: 2px;
+  margin: 0 -2px;
+}
+
+.theme-brand .nav a {
+  padding: 4px 2px;
+  margin: 0 -2px;
+}
+
+/* Inline links (e.g. the client link in the metadata) may wrap: a block box keeps the
+   corners on a rectangle. The back link is already inline-flex (icon + label). */
+.theme-brand .link-accent:not(.back-link) {
+  display: inline-block;
+  max-width: 100%;
+}
+
+/* The underline is replaced by the corners. */
+.theme-brand .link-accent::after {
+  display: none;
+}
+
+.highlight {
+  color: var(--accent-secondary);
+  font-weight: 500;
+}
+
+/* Scroll animations */
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+  transition-delay: calc(var(--stagger-index, 0) * 80ms);
+}
+
+.fade-in-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-section {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Underline hover for identity/nav-style links: bottom-anchored,
+   grows from left, decoupled from color so callers set their own tone. */
+.underline-hover {
+  position: relative;
+  text-decoration: none;
+  padding-bottom: 2px;
+}
+
+.underline-hover::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 2px;
+  background: var(--accent-primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.underline-hover:hover::after,
+.underline-hover:focus-visible::after {
+  transform: scaleX(1);
+}
+
+::selection {
+  background: transparent;
+  color: var(--selection-text);
+  text-shadow: var(--selection-shadow);
+}

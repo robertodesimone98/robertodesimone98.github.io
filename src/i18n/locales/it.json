@@ -1,0 +1,264 @@
+{
+  "landing": {
+    "eyebrowGaming": "Cinematic",
+    "titleGaming": "Gaming",
+    "subtitleGaming": "Inquadrature e storie dai mondi dei videogiochi",
+    "eyebrowBrand": "Brands & Creators",
+    "titleBrand": "Clients",
+    "subtitleBrand": "Storie d'impatto, pensate per i social"
+  },
+  "header": {
+    "nav": {
+      "home": "Home",
+      "projects": "Progetti",
+      "about": "Chi sono",
+      "contact": "Contatti"
+    },
+    "openMenu": "Apri menu",
+    "closeMenu": "Chiudi menu",
+    "homeLabel": "Torna alla pagina iniziale",
+    "zone": {
+      "gaming": "Gaming",
+      "brand": "Clients"
+    }
+  },
+  "gaming": {
+    "hero": {
+      "eyebrow": "Video Editor e Content Creator",
+      "title": "rawb.start",
+      "subtitle": "Il gioco ti dà una camera. Io ne cerco un'altra.\nCatturo le scene dall'angolazione che il gioco non ti offre, scelgo ogni movimento e inquadratura, poi ne faccio una storia visiva."
+    },
+    "projects": {
+      "items": {
+        "trailers": {
+          "title": "Trailer",
+          "description": "Trailer cinematografici di **grandi giochi**, montati per _Instagram_, TikTok e YouTube.",
+          "sections": {
+            "fist": {
+              "title": "F.I.S.T"
+            },
+            "metro": {
+              "title": "Metro"
+            },
+            "constance": {
+              "title": "Constance"
+            }
+          }
+        },
+        "ambient-overviews": {
+          "title": "Panoramiche ambientali",
+          "description": "Panoramiche ambientali che lasciano parlare il **mondo** di ogni gioco."
+        },
+        "miniatures": {
+          "title": "Miniature",
+          "description": "Tutto è _piccolino_ e *bellino*!"
+        },
+        "camas-game-slice": {
+          "title": "A Slice of indies",
+          "description": "Cama's Game Slice mi ha affidato il video dei suoi **giochi indie**: una serie di **trailer**, uno **showreel** che riunisce tutti i titoli e i video del **portfolio**, dalla hero alle anteprime delle card dei progetti."
+        }
+      },
+      "groups": {
+        "work": {
+          "subtitle": "per studi e creator"
+        },
+        "personal": {
+          "subtitle": "dai miei canali"
+        }
+      }
+    },
+    "about": {
+      "cta": "Parliamone"
+    },
+    "clients": {
+      "title": "Canali e clienti"
+    }
+  },
+  "brand": {
+    "hero": {
+      "eyebrow": "Video Editor",
+      "title": "Roberto De Simone",
+      "subtitle": "Video curati che raccontano un brand: ritmo pulito, messaggio chiaro e un'identità riconoscibile."
+    },
+    "projects": {
+      "items": {
+        "gaming-dogs": {
+          "description": "Gaming Dogs p il canale gaming di **Slim Dogs**, che combina **videogiochi** e **storytelling** tramite ironia e formati altamente rifiniti."
+        },
+        "pratt": {
+          "description": "Prattquello",
+          "sections": {
+            "stories": {
+              "title": "Food Stories",
+              "description": "Prattquello è un content creator italiano che crea contenuti digitali focalizzati su **cibo** e **intrattenimento**. Il suo approccio è riassunto dalla frase **_mangiare non è solo masticare_**, che risiede al centro del suo format principale, in cui il cibo diventa un racconto visivo: **_Food Stories_**. Come **editor**, ho lavorato all'evoluzione del format, introducendo **miglioramenti** alla struttura dei video e al modo in cui il contenuto viene presentato. Un equilibrio tra estetica e narrazione, per far sì che ogni storia funzioni nel modo più **diretto** possibile."
+            },
+            "mulino": {
+              "title": "Mulino",
+              "description": "**_Il Mulino_** è un format dal ritmo serrato in cui **cibo** e **battute** si incontrano. Nel **montaggio**, mi sono concentrato sull'ottimizzazione dei **tempi** comici e sul mantenimento di un'**energia** elevata, creando un flusso rapido e **coinvolgente**, pensato in particolare per il formato verticale."
+            },
+            "travel": {
+              "title": "Travel",
+              "description": "Un format a metà tra **viaggi** e **cibo** che racconta storie di tradizioni, luoghi e **persone** attraverso l'alimentazione. Nel **montaggio**, ho lavorato per dare continuità alla **narrazione**, bilanciando inquadrature di contesto, fasi di preparazione e interazione **umana**. L'obiettivo è catturare non solo ciò che viene mangiato, ma anche l'ambiente e le **storie** che vi ruotano attorno."
+            }
+          }
+        },
+        "alessandro-benetton": {
+          "description": "Video talk realizzati per Alessandro Benetton, imprenditore e manager, incentrati su **esperienze** e riflessioni sul **mondo del business**. In fase di **montaggio**, ho lavorato per strutturare i contenuti in modo chiaro e **fluido**, perfezionando il **ritmo** e l'organizzazione del discorso per migliorare l'esperienza di visione."
+        },
+        "san-carlo": {
+          "description": "San Carlo Taste Hunter è un progetto di **branded content** incentrato sulla narrazione legata al mondo del **cibo**, che vede la partecipazione di diversi **content creator** del settore. In qualità di **editor**, mi sono occupato del riadattamento di video già esistenti, apportando le **modifiche richieste** dal cliente e garantendo un risultato **coerente** ed efficace."
+        },
+        "slim-dogs": {
+          "sections": {
+            "youtube": {
+              "title": "YouTube",
+              "description": "Ho lavorato ai principali format di Slim Dogs, tra cui **_Come ca**o hanno fatto_**, **_Disastri produttivi_**, **_La scienza di…_** e **_Professionista reagisce_**: contenuti basati su analisi, narrazione e intrattenimento. Mi sono occupato del **montaggio** e del **pre-montaggio**, collaborando con gli autori alla selezione dei **contenuti** e alla costruzione della **struttura narrativa**."
+            },
+            "social": {
+              "title": "Social",
+              "description": "Ho lavorato ai format social più riconoscibili di **Slim Dogs** e **Cane Secco** per **Instagram** e **TikTok**, occupandomi del **montaggio** di contenuti pensati per un linguaggio rapido e immediato. Oltre al montaggio, ho curato anche la **color correction** di alcuni video, ponendo l'accento sul ritmo, sull'**impatto visivo** e sulla leggibilità in formati dal taglio dinamico."
+            }
+          }
+        },
+        "prime-video": {
+          "description": "Progetti realizzati in collaborazione con **Amazon Prime Video** e **Slim Dogs**, che hanno coinvolto sceneggiatori, attori e altre figure legate alle serie della piattaforma. Mi sono occupato del **montaggio** di video per **YouTube** e di contenuti per i **social** (reel e storie) in occasione del lancio di **The Traitors Italia**."
+        },
+        "nuvola-yoga": {
+          "description": "Contenuti per il canale YouTube di Nuvola Yoga, incentrati sulla pratica dello **yoga** e sul **benessere**. Mi sono occupato del **montaggio**, adottando un **ritmo calmo** e disteso e prestando particolare attenzione alla **fluidità** dei movimenti degli istruttori."
+        },
+        "backstage-hiver": {
+          "description": "**Dietro le quinte** del cortometraggio **_Hiver_**, realizzato come progetto finale del corso per **Videomaker** presso l’**ITS Rossellini**. Ho ricoperto il ruolo di **operatore di ripresa** e **montatore**, immortalando i momenti salienti per **documentare** il set e realizzando **interviste** ad attori e membri della troupe."
+        },
+        "masterclass-festa-cinema-roma": {
+          "description": "Grazie all'**ITS Rossellini**, ho avuto l'opportunità di lavorare alla prestigiosa **Festa del Cinema di Roma** in qualità di **operatore di ripresa** e **montatore** durante le masterclass con nomi illustri del cinema: **Viggo Mortensen**, **Chiara Mastroianni**, i **fratelli D'Innocenzo**, **Dennis Lehane** e **Saverio Costanzo**. Un'esperienza straordinaria che mi ha permesso di prendere parte attiva a uno degli eventi più importanti del **panorama cinematografico internazionale**."
+        },
+        "color-grading": {
+          "description": "Progetti di **color grading** realizzati in modo indipendente per esplorare il **potenziale narrativo del colore** e valorizzare al massimo l'**estetica** di ogni clip."
+        },
+        "motion-graphic": {
+          "description": "Questa serie di progetti è stata realizzata durante il corso per **Videomaker** presso l'**ITS Rossellini**, nell'ambito del modulo dedicato ad **After Effects**. Tutte le animazioni sono state create dal sottoscritto, mentre le illustrazioni sono state fornite dal docente."
+        },
+        "motion-video": {
+          "description": "Questa serie di progetti è stata realizzata durante il corso per **Videomaker** presso l'**ITS Rossellini**, nell'ambito del modulo dedicato ad **After Effects**. Tutte le animazioni sono state create dal sottoscritto, mentre le illustrazioni sono state fornite dal docente."
+        },
+        "nimh24": {
+          "description": "Montaggio dell'evento **Not In My House 24** del 7 giugno 2024, realizzato per **Roma3x3** e sponsorizzato da **Givova**. Ho curato il montaggio del video per mettere in risalto l'**energia** del torneo di **basket**, utilizzando esclusivamente riprese effettuate dal sottoscritto. Il filmato presenta sequenze dinamiche che catturano i momenti più spettacolari e **intensi** della giornata. Attraverso questo montaggio **indipendente**, ho voluto conferire all'evento un tocco personale, valorizzando non solo l'azione in campo, ma anche lo **spirito sportivo** e la **passione** dei giocatori."
+        },
+        "aspettando-il-779": {
+          "description": "**Aspettando il 779** è un progetto realizzato in collaborazione con altri studenti e docenti del corso di **Videomaking** presso l’**Accademia Informatica**, che ha portato alla creazione di un cortometraggio ispirato all’opera teatrale **_Aspettando Godot_**. Nel film, ho ricoperto il ruolo di **operatore di ripresa** e, in parte, di **montatore**. La narrazione ruota attorno all’attesa di un autobus ATAC a Roma: un’esperienza quotidiana che diventa il fulcro della storia, fondendo **umorismo e riflessione** all’interno di un contesto realistico."
+        },
+        "ops": {
+          "description": "Cortometraggio scritto e diretto da me, ideato in **tre ore** e girato in un **unico piano sequenza**. Il corto esplora una situazione **paradossale** legata a un incidente stradale. Attraverso una sceneggiatura e una regia improntate a un **umorismo dark e bizzarro**, il corto gioca con le aspettative dello spettatore, offrendo una visione **surreale** e originale di una **situazione inattesa**."
+        }
+      },
+      "groups": {
+        "work": {
+          "subtitle": "per clienti e brand"
+        },
+        "personal": {
+          "subtitle": "ricerca e sperimentazione"
+        }
+      }
+    },
+    "about": {
+      "cta": "Scrivimi"
+    },
+    "clients": {
+      "title": "Hanno lavorato con me"
+    }
+  },
+  "about": {
+    "title": "Chi sono",
+    "role": "Video Editor",
+    "introGaming": "Sono un <hl>video editor</hl> e i videogiochi sono la mia passione: monto highlight, trailer e contenuti per Instagram con un unico obiettivo, tenere incollato chi guarda dal primo secondo. Lavoro sul <hl>ritmo</hl>, sul suono e sui momenti che fanno la differenza, perché una buona clip non si limita a mostrare la partita: la racconta.",
+    "introBrand": "Sono un <hl>video editor</hl> e lavoro con brand e creator per trasformare idee e materiale grezzo in video chiari e curati. Mi occupo di contenuti <hl>social</hl> e video di brand, con attenzione a coerenza visiva, ritmo e messaggio. Il mio obiettivo è che ogni video suoni come il brand che rappresenta.",
+    "toolsLabel": "Strumenti"
+  },
+  "projects": {
+    "sectionTitle": "Progetti",
+    "showAll": "Mostra tutti",
+    "showLess": "Mostra meno",
+    "categories": {
+      "social": "Social",
+      "trailer": "Trailer",
+      "web": "Web video",
+      "motion": "Motion Graphic",
+      "color": "Color correction",
+      "short-film": "Cortometraggio",
+      "backstage": "Backstage",
+      "masterclass": "Masterclass",
+      "travel": "Travel",
+      "food": "Food",
+      "short": "Short film",
+      "storytelling": "Storytelling",
+      "overview": "Panoramica",
+      "miniatures": "Miniature",
+      "gaming": "Gaming"
+    },
+    "groups": {
+      "work": {
+        "title": "Lavori"
+      },
+      "personal": {
+        "title": "Progetti"
+      }
+    }
+  },
+  "projectDetail": {
+    "labels": {
+      "category": "CATEGORIA",
+      "channels": "PUBBLICATO SU",
+      "period": "PERIODO",
+      "client": "CLIENTE",
+      "course": "CORSO",
+      "personal": "TIPO",
+      "personalValue": "Progetto personale",
+      "present": "in corso",
+      "channel": "CANALE"
+    },
+    "backToProjects": "Tutti i progetti",
+    "notFound": "Progetto non trovato.",
+    "externalLinkLabels": {
+      "youtube": "Guarda su YouTube",
+      "instagram": "Guarda su Instagram",
+      "website": "Vai al sito"
+    },
+    "backToProjectsShort": "Progetti"
+  },
+  "projectNav": {
+    "label": "Altri progetti",
+    "previous": "Precedente",
+    "next": "Successivo"
+  },
+  "video": {
+    "play": "Riproduci su {{platform}}: {{title}}",
+    "openOn": "Apri su {{platform}}: {{title}}"
+  },
+  "experience": {
+    "title": "Esperienza",
+    "education": "Formazione",
+    "present": "in corso",
+    "items": {
+      "slim-dogs": {
+        "role": "Video Editor",
+        "description": "Montaggio long-form e short-form per YouTube e social, con focus su ritmo e retention. Per creator e brand come Gaming Dogs, Amazon Prime Video e San Carlo."
+      },
+      "festa-del-cinema": {
+        "role": "Operatore, montatore e fotografo",
+        "description": "Riprese e montaggio delle masterclass con Viggo Mortensen e Dennis Lehane, tra gli altri. Foto del red carpet."
+      },
+      "freelance": {
+        "role": "Operatore e montatore video",
+        "description": "Reel, trailer e showreel di giochi indie per Cama's Game Slice. Riprese di eventi per Rome Future Week e Roma3x3."
+      }
+    },
+    "educationItems": {
+      "its-rossellini": {
+        "title": "Diploma Tecnico Superiore Videomaker Cinema e TV"
+      },
+      "accademia-informatica": {
+        "title": "Corso Videomaker"
+      }
+    }
+  }
+}

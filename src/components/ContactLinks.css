@@ -1,0 +1,42 @@
+.contact-links {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 28px 28px 36px;
+}
+
+/* The gap leaves room for the gaming offset shadow (4px) and the brand HUD corners (6px). */
+.contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Square icon button: size and padding only; colours, shadow, corners and hover
+   come from .btn / .btn--primary in theme.css. */
+.contact-link {
+  width: 44px;
+  padding: 0;
+  gap: 0;
+}
+
+.contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 640px) {
+  .contact-links {
+    padding: 24px 20px 20px;
+  }
+}
+
