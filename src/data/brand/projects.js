@@ -167,7 +167,7 @@ export const brandProjects = [
     link: { type: 'instagram', url: 'https://www.instagram.com/lhiver_corto/' },// facoltativo, bottone in fondo
     sections: [
       section('video', row([
-        drive('1pa2mvND_4ngHl3_XfLpSijDDoXv2EKl9', '/covers/brand/hiver-cover.jpg'),
+        drive('1pa2mvND_4ngHl3_XfLpSijDDoXv2EKl9', '/videos/preview/preview-hiver.jpg'),
       ])),
     ],
   },

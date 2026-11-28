@@ -15,6 +15,10 @@ import '../components/ProjectDetail.css'
 
 // Zone is already validated by ZoneLayout. Same page for both zones; the
 // content comes from data/<zone>/projects.js and the texts from the locales.
+
+// Hero images of the brand projects are not ready yet: hidden. Set to true to show them.
+const SHOW_BRAND_HERO = false
+
 function ProjectDetail() {
   const { t, i18n } = useTranslation()
   const { zone, slug } = useParams()
@@ -52,9 +56,11 @@ function ProjectDetail() {
       <ProjectHeader zone={zone} />
 
       <div className="project-detail-wrap">
-        <div className="project-hero">
-          <VideoTile tile={project.hero} title={title} style={{ height: '100%' }} />
-        </div>
+        {(zone !== 'brand' || SHOW_BRAND_HERO) && (
+          <div className="project-hero">
+            <VideoTile tile={project.hero} title={title} style={{ height: '100%' }} />
+          </div>
+        )}
 
         <div className="project-body">
           <div ref={contentRef} className={`fade-in-section ${isContentVisible ? 'is-visible' : ''}`}>
