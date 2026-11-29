@@ -51,6 +51,9 @@ export const gamingProjects = [
         section('metro', row([ig('https://www.instagram.com/rawb.start/reel/DehrK4nuzUK/', '/ig-previews/metro-trailer.jpg')], 'lg')),
         section('constance', row([ig('https://www.instagram.com/rawb.start/reel/DeOxKRzMOHE/', '/ig-previews/constance-trailer.jpg')], 'lg')),
       ),
+      columns(
+        section('gta', row([yt('Zwl7LCWsuW0')])),
+      ),
     ],
   },
   {
